@@ -4,6 +4,7 @@ import { MemoryRouter } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import App from '../src/App.js';
 
+
 function renderRoute(route: string) {
   return render(<MemoryRouter initialEntries={[route]}><App /></MemoryRouter>);
 }
